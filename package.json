@@ -1,0 +1,14 @@
+{
+  "name": "student-management",
+  "version": "1.0.0",
+  "description": "Student Management System",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && python -m http.server 5000"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

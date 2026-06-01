@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="title">📚 Student Management System</h1>
+        <p class="subtitle">Manage your students efficiently</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="form-container">
+          <h2 class="form-title">Add New Student</h2>
+          <form id="studentForm" class="form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input 
+                type="text" 
+                id="name" 
+                placeholder="Enter student name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input 
+                type="email" 
+                id="email" 
+                placeholder="Enter student email"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="course">Course</label>
+              <input 
+                type="text" 
+                id="course" 
+                placeholder="Enter course name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="age">Age</label>
+              <input 
+                type="number" 
+                id="age" 
+                placeholder="Enter student age"
+                min="1"
+                max="100"
+                required
+              >
+            </div>
+
+            <button type="submit" class="btn btn-primary">Add Student</button>
+          </form>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <section class="content">
+        <!-- Search Bar -->
+        <div class="search-container">
+          <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Search students by name..."
+            class="search-input"
+          >
+          <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <!-- Message Container -->
+        <div id="messageContainer" class="message-container"></div>
+
+        <!-- Loading Indicator -->
+        <div id="loading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Loading students...</p>
+        </div>
+
+        <!-- Students Grid -->
+        <div class="students-container">
+          <div id="studentsGrid" class="students-grid"></div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state hidden">
+          <div class="empty-icon">👨‍🎓</div>
+          <h3>No Students Found</h3>
+          <p>Add your first student to get started!</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
